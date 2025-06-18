@@ -32,3 +32,43 @@ You can use the balance request to find out what's the amount available is on a 
 `GET` operation is possible only for this request!
 End-point for this operation:
 `{{baseUrl}}/v1/balance `
+
+Responses will return standard codes.
+
+rESPONSE Code `200: OK`
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "refund_and_dispute_prefunding": {
+        "available": [
+            {
+                "amount": 0,
+                "currency": "usd"
+            }
+        ],
+        "pending": [
+            {
+                "amount": 0,
+                "currency": "usd"
+            }
+        ]
+    }
+}
