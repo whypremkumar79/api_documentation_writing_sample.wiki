@@ -1,7 +1,7 @@
 This is the technical writing portfolio of Prem Kumar.
 
 # Samples Tripe Api Documentation
-##Introduction
+## Introduction
  -> What is Stripe: What's this API all about; Use this API for ... financial management of online stores...
 
 ## How to Connect to the Stripe API
